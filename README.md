@@ -1,64 +1,87 @@
-# Multimedial
+# multimedial
+#### Exploracion creativa de arte, tecnologia y medios digitales interactivos
 
-#### Exploración creativa de arte, tecnología y medios digitales interactivos
+### index
+## Unidad I.  [Hipervícunlo](#unidad-i--hipervicunlo-) <br> 
 
-## Índice
+5. [Mi sitio web portafolio](https://amzyhormazabal.github.io/multimedial/w/index.html)
 
-- [Unidad I](#unidad-i)
-- [Unidad II](#unidad-ii)
-- [Portafolio](https://amzyhormazabal.github.io/multimedial/w/index.html)
+## Unidad II. [Programación visual creativa basada en nodos](#programación-visual-creativa-basada-en-nodos) <br>
+1. [Intro ToucDesigner](#1-intro-a-touchdesigner) <br>
+2. [Ejercicios:](#2-canasta-de-ejercicios) <br>
+##### Nube de puntos con Pop basada en imágenes, Lsystem, Mapping básico 
 
-## Unidad I
 
-**BITÁCORA / CONTENIDOS**
+ejercicio 1, semana 1
 
-### 01 — Mi primera página
+```
+<!DOCTYPE html>
+<!-- Indica al navegador que este documento usa HTML5 -->
 
-**HTML · PRIMEROS PASOS**
+<html>
+<!-- Inicio del documento HTML -->
 
-Primer acercamiento a la creación de una página web mediante HTML. En este ejercicio se trabaja con la estructura básica del documento y la organización de sus contenidos.
+<head>
+<!-- Sección donde van metadatos, título y estilos -->
 
-### 02 — Enlaces — Links
+<meta charset="UTF-8">
+<!-- Define la codificación de caracteres para que se vean bien tildes y símbolos -->
 
-**NAVEGACIÓN**
+<title>Multimedial</title>
+<!-- Título de la página que aparece en la pestaña del navegador -->
 
-Exploración de los enlaces para conectar documentos y permitir la navegación entre páginas. En el código inicial se utilizó un enlace con el texto “MÁSCARAS” que dirigía a `obra.html`.
+<style>
+/* Aquí comienza la sección de estilos CSS que define la apariencia visual */
 
-### 03 — Mini sitio: tres páginas conectadas
+body{
+/* "body" se refiere a todo el contenido visible de la página */
 
-**ESTRUCTURA · CONEXIONES**
+  background-color: white;
+  /* Define que el fondo de toda la página sea blanco */
 
-Organización de un pequeño sitio web compuesto por tres páginas relacionadas entre sí mediante un sistema de navegación.
+  color: black;
+  /* Define que el color del texto sea negro */
 
-- [Página de inicio](index.html)
-- [Unidad I](unidad1.html)
-- [Portafolio](portafolio.html)
+  margin: 0;
+  /* Elimina los márgenes que los navegadores agregan por defecto */
 
-Estas tres páginas forman la estructura inicial de esta bitácora.
+  height: 100vh;
+  /* Hace que el alto del cuerpo sea igual al 100% de la altura de la pantalla */
 
-### 04 — CSS intermedio
+  display: flex;
+  /* Activa el sistema Flexbox para organizar y centrar elementos */
 
-**CSS · INTERACCIÓN · LAYOUT**
+  justify-content: center;
+  /* Centra el contenido horizontalmente */
 
-Aplicación de estilos para definir colores, tipografías, espacios, distribución y adaptación de los elementos de la página. También se incorporan estados de interacción, como el cambio visual de los enlaces al pasar el cursor.
+  align-items: center;
+  /* Centra el contenido verticalmente */
 
-### 05 — Sitio web experimental / Portafolio
+  font-family: Arial, sans-serif;
+  /* Define la tipografía del texto */
 
-**PROYECTO PERSONAL**
+  font-size: 60px;
+  /* Define el tamaño grande del texto */
 
-Espacio para reunir exploraciones y trabajos personales, incluyendo el desarrollo de una propuesta audiovisual y su lenguaje visual.
+}
+/* Fin de las reglas de estilo del body */
 
-[Portafolio](https://amzyhormazabal.github.io/multimedial/w/index.html)
+</style>
+<!-- Fin de la sección de estilos -->
 
-## Unidad II
+</head>
+<!-- Fin de la sección head -->
 
-### Programación visual creativa basada en nodos
+<body>
+<!-- Inicio del contenido visible de la página -->
 
-1. **Intro TouchDesigner**
-2. **Ejercicios**
+MULTIMEDIAL
+<!-- Texto que aparece en el centro de la pantalla -->
 
-Nube de puntos con Pop basada en imágenes, Lsystem y Mapping básico.
+</body>
+<!-- Fin del contenido visible -->
 
-### Ejercicio 1 — Semana 1
+</html>
+<!-- Fin del documento HTML -->
 
-[![Ejercicio final de Unidad II](https://giphy.com/gifs/aAGVirKI5qF5B7cbgq)](https://giphy.com/gifs/aAGVirKI5qF5B7cbgq)
+```

@@ -1,0 +1,7 @@
+BITÁCORA DIGITAL — AMZY HORMAZABAL
+
+1. Mantén la estructura de carpetas: css, js e img.
+2. Abre index.html para revisar la portada.
+3. La imagen de portada ya está en img/portada-amzy.jpg.
+4. El video entregamultimedial.mp4 no está incluido en este ZIP; portafolio.html espera encontrarlo en videos/entregamultimedial.mp4.
+5. Cuando tengas todos los materiales, sube el contenido de esta carpeta a tu repositorio de GitHub conservando las carpetas.
